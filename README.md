@@ -66,4 +66,8 @@ npm install
 npm run dev
 ```
 
+## Live Demo
+
+🔗 [View live project](https://twitter-clone-project-nine.vercel.app/)
+
 Open http://localhost:5173
